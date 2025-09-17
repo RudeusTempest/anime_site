@@ -1,0 +1,8 @@
+body{background-color: black;}
+h1{color: white;border-top-style:outset;border-bottom-style: outset; text-align: center; padding: 20px;}
+h2{font-family: "Libre Franklin";}
+#vs{color: rgb(251, 244, 45);}
+#aot{color: rgb(19, 156, 14);}
+#orb{color: aqua}
+#ds{color: #fc0000;}
+div{border-top-style:outset;}
